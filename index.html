@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Curated directory of popular classic PC games that are genuinely playable in modern web browsers via WebAssembly, js-dos, and JavaScript ports.">
+  <title>Browser PC Games | Classic PC Hits Playable Online</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to game catalog</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <p class="eyebrow">Open Web Preservation Directory</p>
+        <h1>Browser PC Games</h1>
+        <p class="lead">
+          Iconic PC titles you can launch directly in a modern browser using WebAssembly,
+          <code>js-dos</code> emulation, and open-source engine ports—no installer required.
+        </p>
+      </div>
+      <div class="header-actions">
+        <a class="repo-link" href="https://github.com/milindmore22/browser-pc-games" target="_blank" rel="noopener noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+          </svg>
+          <span>View on GitHub</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="shell">
+    <section class="controls-panel" aria-labelledby="filter-heading">
+      <h2 id="filter-heading" class="visually-hidden">Search and filter games</h2>
+
+      <div class="search-row">
+        <div class="search-field">
+          <label for="game-search">Search catalog</label>
+          <input
+            id="game-search"
+            type="search"
+            placeholder="Search by title, developer, or year (e.g. GTA, Valve, 1996)..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="engine-field">
+          <label for="engine-select">Runtime</label>
+          <select id="engine-select">
+            <option value="all">All runtimes</option>
+            <option value="js-dos">js-dos / DOSBox</option>
+            <option value="wasm">WebAssembly (WASM)</option>
+            <option value="js">JavaScript Port</option>
+          </select>
+        </div>
+      </div>
+
+      <nav class="genre-nav" aria-label="Game genres">
+        <div class="pill-group" id="genre-filters" role="group" aria-label="Filter by genre">
+          <button type="button" class="filter-pill" data-genre="all" aria-pressed="true">All Games</button>
+          <button type="button" class="filter-pill" data-genre="Action & Open World" aria-pressed="false">Action &amp; Open World</button>
+          <button type="button" class="filter-pill" data-genre="First-Person Shooter" aria-pressed="false">First-Person Shooter</button>
+          <button type="button" class="filter-pill" data-genre="Real-Time Strategy" aria-pressed="false">Real-Time Strategy</button>
+          <button type="button" class="filter-pill" data-genre="Racing & Sports" aria-pressed="false">Racing &amp; Sports</button>
+          <button type="button" class="filter-pill" data-genre="RPG & Adventure" aria-pressed="false">RPG &amp; Adventure</button>
+          <button type="button" class="filter-pill" data-genre="Simulation & Tycoon" aria-pressed="false">Simulation &amp; Tycoon</button>
+        </div>
+      </nav>
+
+      <div class="results-bar">
+        <p id="results-count" aria-live="polite" class="results-count">Loading catalog…</p>
+        <button type="button" id="reset-filters" class="reset-btn" hidden>Reset filters</button>
+      </div>
+    </section>
+
+    <section aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading" class="section-heading">Playable Catalog</h2>
+      <div id="games-grid" class="games-grid"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <h3>No matching games found</h3>
+        <p>Try clearing your search query or switching back to all genres and runtimes.</p>
+      </div>
+    </section>
+
+    <section class="availability-note" aria-labelledby="availability-heading">
+      <h2 id="availability-heading" class="section-heading">About 2000s DirectX Hits &amp; Cloud-Only Titles</h2>
+      <p class="note-intro">
+        This directory only lists games with verified, playable browser ports. Several beloved mid-2000s PC
+        titles—including <strong>Call of Duty (2003+)</strong>, <strong>Max Payne (2001)</strong>,
+        <strong>Need for Speed: Most Wanted (2005)</strong>, and <strong>EA Sports Cricket 07 (2006)</strong>—do
+        not yet have public, legal native or WebAssembly browser ports due to DirectX 8/9 hardware dependencies
+        and publisher licensing.
+      </p>
+      <ul class="note-list">
+        <li>
+          <strong>Already playable natively / via WASM:</strong> <em>Grand Theft Auto</em>, <em>GTA 2</em>,
+          <em>GTA: Vice City</em>, <em>The Need for Speed SE</em>, <em>Counter-Strike 1.6</em>,
+          <em>Warcraft III</em>, <em>Age of Empires II</em>, and <em>Diablo</em>.
+        </li>
+        <li>
+          <strong>2000s DirectX 8/9 titles:</strong> Typically require a local PC install or a licensed cloud-streaming
+          service (such as GeForce NOW or Xbox Cloud Gaming) to run in a browser tab.
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>
+        Maintained in <a href="https://github.com/milindmore22/browser-pc-games" target="_blank" rel="noopener noreferrer">milindmore22/browser-pc-games</a>.
+        All play links point to external preservation archives and open-source web ports (DOS.Zone, Play-CS, DevilutionX, PrinceJS).
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="game-dialog" class="game-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <p id="dialog-meta" class="dialog-meta"></p>
+        <h2 id="dialog-title"></h2>
+      </div>
+      <button type="button" id="dialog-close" class="dialog-close" aria-label="Close game details">
+        <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p id="dialog-summary"></p>
+      <div class="controls-box">
+        <h3>Quick Controls</h3>
+        <p id="dialog-controls"></p>
+      </div>
+    </div>
+    <div class="dialog-footer">
+      <button type="button" id="dialog-cancel" class="btn-secondary">Close</button>
+      <a id="dialog-play" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+        Launch in Browser
+      </a>
+    </div>
+  </dialog>
+</body>
+</html>
