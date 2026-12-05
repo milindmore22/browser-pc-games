@@ -8,13 +8,6 @@ A curated directory of **popular classic PC games** that are genuinely playable 
 
 ## Playable Games Catalog
 
-### Action & Open World
-| Game | Year | Developer | Browser Runtime | Play |
-| :--- | :--- | :--- | :--- | :--- |
-| **Grand Theft Auto** | 1997 | DMA Design | js-dos / DOSBox | [Play](https://dos.zone/grand-theft-auto-1997/) |
-| **Grand Theft Auto 2** | 1999 | DMA Design | js-dos / Win9x | [Play](https://dos.zone/grand-theft-auto2/) |
-| **Grand Theft Auto: Vice City** | 2002 | Rockstar North | WebAssembly / DOS.Zone | [Play](https://dos.zone/grand-theft-auto-vice-city/) |
-
 ### First-Person Shooters
 | Game | Year | Developer | Browser Runtime | Play |
 | :--- | :--- | :--- | :--- | :--- |

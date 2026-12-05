@@ -1,44 +1,5 @@
 [
   {
-    "id": "gta-1997",
-    "title": "Grand Theft Auto",
-    "aliases": ["GTA", "GTA 1"],
-    "year": 1997,
-    "developer": "DMA Design",
-    "genre": "Action & Open World",
-    "engine": "js-dos",
-    "engineLabel": "js-dos / DOSBox",
-    "playUrl": "https://dos.zone/grand-theft-auto-1997/",
-    "summary": "The top-down open-world crime classic that launched the GTA franchise across Liberty City, Vice City, and San Andreas.",
-    "controls": "Arrow keys to move/drive, Ctrl to fire/punch, Enter to enter/exit vehicles, Space for handbrake."
-  },
-  {
-    "id": "gta-2",
-    "title": "Grand Theft Auto 2",
-    "aliases": ["GTA", "GTA 2"],
-    "year": 1999,
-    "developer": "DMA Design",
-    "genre": "Action & Open World",
-    "engine": "js-dos",
-    "engineLabel": "js-dos / Win9x",
-    "playUrl": "https://dos.zone/grand-theft-auto2/",
-    "summary": "Retro-futuristic top-down sandbox introducing rival gang respect mechanics, dynamic lighting, and chaotic city missions.",
-    "controls": "Arrow keys to move/drive, Ctrl to attack, Enter to hijack vehicles, Z/X to cycle weapons."
-  },
-  {
-    "id": "gta-vice-city",
-    "title": "Grand Theft Auto: Vice City",
-    "aliases": ["GTA", "GTA VC", "Vice City"],
-    "year": 2002,
-    "developer": "Rockstar North",
-    "genre": "Action & Open World",
-    "engine": "wasm",
-    "engineLabel": "WebAssembly / DOS.Zone",
-    "playUrl": "https://dos.zone/grand-theft-auto-vice-city/",
-    "summary": "The iconic 1980s Miami-inspired 3D open-world adventure following Tommy Vercetti's rise through Vice City.",
-    "controls": "WASD to move/drive, Mouse to aim/look, Left Click to fire, F or Enter for vehicles."
-  },
-  {
     "id": "need-for-speed-se",
     "title": "The Need for Speed: Special Edition",
     "aliases": ["NFS"],
